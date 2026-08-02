@@ -1,0 +1,8 @@
+opinion_modifiers = {
+	PPB_burgundian_cooperation = {
+		value = 25
+		months = 24
+		decay = 1
+	}
+}
+

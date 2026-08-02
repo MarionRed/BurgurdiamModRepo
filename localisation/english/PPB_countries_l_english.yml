@@ -1,0 +1,17 @@
+﻿l_english:
+ BRG: "Burgundy"
+ BRG_DEF: "the Republic of Burgundy"
+ BRG_ADJ: "Burgundian"
+ BRG_democratic: "Republic of Burgundy"
+ BRG_democratic_DEF: "the Republic of Burgundy"
+ BRG_democratic_ADJ: "Burgundian"
+ BRG_neutrality: "Burgundy"
+ BRG_neutrality_DEF: "Burgundy"
+ BRG_neutrality_ADJ: "Burgundian"
+ BRG_fascism: "Burgundian State"
+ BRG_fascism_DEF: "the Burgundian State"
+ BRG_fascism_ADJ: "Burgundian"
+ BRG_communism: "Burgundian Commune"
+ BRG_communism_DEF: "the Burgundian Commune"
+ BRG_communism_ADJ: "Burgundian"
+

@@ -1,0 +1,25 @@
+ideas = {
+	country = {
+		PPB_constitutional_crisis = {
+			picture = generic_disjointed_gov
+			allowed = {
+				original_tag = BRG
+			}
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = -0.05
+			}
+		}
+
+		PPB_french_influence = {
+			picture = change_leader_rule_influence
+			allowed = {
+				original_tag = BRG
+			}
+			modifier = {
+				political_power_factor = 0.03
+				consumer_goods_factor = 0.03
+			}
+		}
+	}
+}

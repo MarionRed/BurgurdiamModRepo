@@ -1,0 +1,47 @@
+add_namespace = ppb_burgundy
+
+country_event = {
+	id = ppb_burgundy.1
+	title = ppb_burgundy.1.t
+	desc = ppb_burgundy.1.d
+	picture = GFX_report_event_generic_parliament
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	trigger = {
+		tag = BRG
+	}
+
+	option = {
+		name = ppb_burgundy.1.a
+		add_political_power = 25
+		set_country_flag = PPB_republic_must_endure
+	}
+}
+
+country_event = {
+	id = ppb_burgundy.2
+	title = ppb_burgundy.2.t
+	desc = ppb_burgundy.2.d
+	picture = GFX_report_event_generic_parliament
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	trigger = {
+		tag = BRG
+	}
+
+	option = {
+		name = ppb_burgundy.2.a
+		set_country_flag = PPB_continue_french_policy
+		add_political_power = 25
+	}
+
+	option = {
+		name = ppb_burgundy.2.b
+		set_country_flag = PPB_transform_france_policy
+		add_political_power = 25
+	}
+}

@@ -1,0 +1,17 @@
+characters = {
+	PPB_provisional_president = {
+		name = PPB_provisional_president
+		portraits = {
+			civilian = {
+				large = GFX_portrait_unknown
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { PPB_pragmatic_statesman }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}
+

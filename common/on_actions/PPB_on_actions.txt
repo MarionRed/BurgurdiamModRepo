@@ -1,0 +1,15 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					BRG = { exists = yes }
+				}
+				BRG = {
+					country_event = { id = ppb_burgundy.1 days = 1 }
+				}
+			}
+		}
+	}
+}
+

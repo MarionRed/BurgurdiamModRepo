@@ -1,0 +1,5 @@
+BRG = {
+	color = rgb { 92 112 138 }
+	color_ui = rgb { 92 112 138 }
+}
+

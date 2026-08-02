@@ -1,0 +1,238 @@
+focus_tree = {
+	id = PPB_burgundy_focus
+
+	country = {
+		factor = 0
+
+		modifier = {
+			add = 10
+			tag = BRG
+		}
+	}
+
+	initial_show_position = {
+		focus = PPB_the_constitutional_crisis
+	}
+
+	default = no
+
+	focus = {
+		id = PPB_the_constitutional_crisis
+		icon = GFX_goal_generic_political_pressure
+		x = 0
+		y = 0
+		cost = 5
+		available = {
+			has_country_flag = PPB_continue_french_policy
+		}
+		available_if_capitulated = yes
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = PPB_the_presidents_concessions
+		icon = GFX_goal_generic_diplomacy
+		prerequisite = { focus = PPB_the_constitutional_crisis }
+		x = 0
+		y = 1
+		relative_position_id = PPB_the_constitutional_crisis
+		cost = 5
+		available = {
+			has_country_flag = PPB_transform_france_policy
+		}
+		available_if_capitulated = yes
+		completion_reward = {
+			add_stability = -0.02
+			add_political_power = 25
+		}
+	}
+
+	focus = {
+		id = PPB_obedience_to_the_provisional_government
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = PPB_the_presidents_concessions }
+		x = 0
+		y = 1
+		relative_position_id = PPB_the_presidents_concessions
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			country_event = { id = ppb_burgundy.2 }
+		}
+	}
+
+	focus = {
+		id = PPB_seek_french_protection
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = PPB_obedience_to_the_provisional_government }
+		mutually_exclusive = { focus = PPB_outmaneuver_paris }
+		x = -2
+		y = 1
+		relative_position_id = PPB_obedience_to_the_provisional_government
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_political_power = 25
+			FRA = {
+				add_opinion_modifier = {
+					target = BRG
+					modifier = PPB_burgundian_cooperation
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = PPB_request_french_industrial_aid
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = PPB_seek_french_protection }
+		x = 0
+		y = 1
+		relative_position_id = PPB_seek_french_protection
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			27 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = PPB_invite_the_french_military_mission
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = PPB_request_french_industrial_aid }
+		x = 0
+		y = 1
+		relative_position_id = PPB_request_french_industrial_aid
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			army_experience = 10
+		}
+	}
+
+	focus = {
+		id = PPB_accept_french_supervision
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = { focus = PPB_invite_the_french_military_mission }
+		x = 0
+		y = 1
+		relative_position_id = PPB_invite_the_french_military_mission
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_stability = -0.03
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = PPB_the_1939_union_proposal
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = { focus = PPB_accept_french_supervision }
+		x = 0
+		y = 1
+		relative_position_id = PPB_accept_french_supervision
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_political_power = 25
+			set_country_flag = PPB_1939_union_proposal_pending
+		}
+	}
+
+	focus = {
+		id = PPB_outmaneuver_paris
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = PPB_obedience_to_the_provisional_government }
+		mutually_exclusive = { focus = PPB_seek_french_protection }
+		x = 2
+		y = 1
+		relative_position_id = PPB_obedience_to_the_provisional_government
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = PPB_court_the_french_parliament
+		icon = GFX_goal_generic_diplomacy
+		prerequisite = { focus = PPB_outmaneuver_paris }
+		x = 0
+		y = 1
+		relative_position_id = PPB_outmaneuver_paris
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_political_power = -25
+			add_stability = 0.02
+		}
+	}
+
+	focus = {
+		id = PPB_expose_the_republics_weakness
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = PPB_court_the_french_parliament }
+		x = 0
+		y = 1
+		relative_position_id = PPB_court_the_french_parliament
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_war_support = 0.03
+		}
+	}
+
+	focus = {
+		id = PPB_call_a_constitutional_convention
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = PPB_expose_the_republics_weakness }
+		x = 0
+		y = 1
+		relative_position_id = PPB_expose_the_republics_weakness
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_political_power = -50
+			set_country_flag = PPB_constitutional_convention_called
+		}
+	}
+
+	focus = {
+		id = PPB_the_federal_compromise
+		icon = GFX_goal_generic_alliance
+		prerequisite = { focus = PPB_call_a_constitutional_convention }
+		x = 0
+		y = 1
+		relative_position_id = PPB_call_a_constitutional_convention
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_stability = 0.03
+		}
+	}
+
+	focus = {
+		id = PPB_proclaim_the_french_federation
+		icon = GFX_goal_generic_major_alliance
+		prerequisite = { focus = PPB_the_federal_compromise }
+		x = 0
+		y = 1
+		relative_position_id = PPB_the_federal_compromise
+		cost = 5
+		available_if_capitulated = yes
+		completion_reward = {
+			add_political_power = 100
+			set_country_flag = PPB_french_federation_not_implemented
+		}
+	}
+}
