@@ -1,0 +1,7 @@
+.vscode/
+*.tmp
+*.log
+*.bak
+*.old
+.DS_Store
+Thumbs.db
