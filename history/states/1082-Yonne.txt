@@ -1,0 +1,31 @@
+state = {
+	id = 1082
+	name = "STATE_1082" # Yonne
+	manpower = 450000
+
+	state_category = town
+
+	history = {
+		owner = BRG
+		victory_points = {
+			9644 2
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = BRG
+		add_core_of = FRA
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 1
+			}
+		}
+	}
+
+	provinces = {
+		9644 3669 3506 3681
+	}
+
+	local_supplies = 0.0
+}

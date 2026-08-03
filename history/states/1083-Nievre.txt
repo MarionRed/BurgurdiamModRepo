@@ -1,0 +1,29 @@
+state = {
+	id = 1083
+	name = "STATE_1083" # Nievre
+	manpower = 370800
+
+	state_category = town
+
+	resources = {
+		aluminium = 3
+	}
+
+	history = {
+		owner = BRG
+		victory_points = {
+			9609 2
+		}
+		buildings = {
+			infrastructure = 3
+		}
+		add_core_of = BRG
+		add_core_of = FRA
+	}
+
+	provinces = {
+		9609 9625 667
+	}
+
+	local_supplies = 0.0
+}

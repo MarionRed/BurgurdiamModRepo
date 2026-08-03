@@ -1,0 +1,37 @@
+state = {
+	id = 1084
+	name = "STATE_1084" # Saone-et-Loire
+	manpower = 580000
+
+	state_category = town
+
+	resources = {
+		steel = 12
+		aluminium = 10
+	}
+
+	history = {
+		owner = BRG
+		victory_points = {
+			9590 2
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+		}
+		add_core_of = BRG
+		add_core_of = OCC
+		add_core_of = FRA
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 1
+			}
+		}
+	}
+
+	provinces = {
+		9590 11794 641 3650 6668 6639
+	}
+
+	local_supplies = 3.0
+}

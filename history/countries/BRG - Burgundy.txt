@@ -35,9 +35,9 @@ set_popularities = {
 add_ideas = {
 	PPB_constitutional_crisis
 	PPB_french_influence
+	PPB_natalist_policies
 	limited_conscription
 	civilian_economy
 }
 
 recruit_character = PPB_provisional_president
-

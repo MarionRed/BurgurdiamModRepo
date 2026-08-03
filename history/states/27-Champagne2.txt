@@ -1,12 +1,12 @@
 state = {
 	id = 27
-	name = "STATE_27" # Bourgogne
-	manpower = 1370800
+	name = "PPB_STATE_27_COTE_DOR" # Cote-d'Or
+	manpower = 610000
 
 	state_category = city
 
 	resources = {
-		aluminium = 11
+		aluminium = 8
 	}
 
 	history = {
@@ -16,22 +16,23 @@ state = {
 		}
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 2
+			industrial_complex = 1
+			arms_factory = 1
 			air_base = 2
 		}
 		add_core_of = BRG
 		add_core_of = FRA
 		1939.1.1 = {
 			buildings = {
-				industrial_complex = 3
+				industrial_complex = 2
+				arms_factory = 1
 			}
 		}
 	}
 
 	provinces = {
-		648 667 680 817 3506 3652 3669 3681 9609 9625 9644 11628
+		3652 680 817 648 11628
 	}
 
 	local_supplies = 0.0
 }
-

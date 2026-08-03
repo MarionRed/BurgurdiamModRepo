@@ -21,5 +21,15 @@ ideas = {
 				consumer_goods_factor = 0.03
 			}
 		}
+
+		PPB_natalist_policies = {
+			picture = generic_manpower_bonus
+			allowed = {
+				original_tag = BRG
+			}
+			modifier = {
+				monthly_population = 0.05
+			}
+		}
 	}
 }
